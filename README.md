@@ -27,14 +27,14 @@ Included in this repository are KiCad schematic files and BOMs for Whisper and W
 <tbody>
   <tr>
     <td>Whisper</td>
-    <td><a href="https://github.com/croissantking/G3-Personality-Card-USB/blob/main/Whisper/Whisper%20USB%20V5.pdf" target="_blank" rel="noopener noreferrer">Whisper USB V5.pdf</a></td>
-    <td><a href="https://github.com/croissantking/G3-Personality-Card-USB/blob/main/Whisper/Whisper%20USB%20BOM.csv" target="_blank" rel="noopener noreferrer">Whisper USB BOM.csv</a></td>
+    <td><a href="https://github.com/croissantking/G3-Personality-Card-USB/blob/main/hardware/Whisper/Whisper%20USB%20V5.pdf" target="_blank" rel="noopener noreferrer">Whisper USB V5.pdf</a></td>
+    <td><a href="https://github.com/croissantking/G3-Personality-Card-USB/blob/main/hardware/Whisper/Whisper%20USB%20BOM.csv" target="_blank" rel="noopener noreferrer">Whisper USB BOM.csv</a></td>
     <td><a href="https://www.mouser.co.uk/api/CrossDomain/GetContext?syncDomains=www&returnUrl=https%3a%2f%2fwww.mouser.com%2fProjectManager%2fProjectDetail.aspx%3fAccessID%3ded20c4f711&async=False&setPrefSub=False&clearPrefSub=False" target="_blank" rel="noopener noreferrer">CK's Whisper USB Mod</a></td>
   </tr>
   <tr>
     <td>Wings A/V</td>
-    <td><a href="https://github.com/croissantking/G3-Personality-Card-USB/blob/main/Wings/Wings%20USB%20V3.pdf" target="_blank" rel="noopener noreferrer">Wings USB V3.pdf</a></td>
-    <td><a href="https://github.com/croissantking/G3-Personality-Card-USB/blob/main/Wings/Wings%20USB%20BOM.csv" target="_blank" rel="noopener noreferrer">Wings USB BOM.csv</a></td>
+    <td><a href="https://github.com/croissantking/G3-Personality-Card-USB/blob/main/hardware/Wings/Wings%20USB%20V3.pdf" target="_blank" rel="noopener noreferrer">Wings USB V3.pdf</a></td>
+    <td><a href="https://github.com/croissantking/G3-Personality-Card-USB/blob/main/hardware/Wings/Wings%20USB%20BOM.csv" target="_blank" rel="noopener noreferrer">Wings USB BOM.csv</a></td>
     <td><a href="https://www.mouser.co.uk/api/CrossDomain/GetContext?syncDomains=www&returnUrl=https%3a%2f%2fwww.mouser.com%2fProjectManager%2fProjectDetail.aspx%3fAccessID%3d3c8a106edf&async=False&setPrefSub=False&clearPrefSub=False" target="_blank" rel="noopener noreferrer">CK's Wings USB Mod</a></td>
   </tr>
 </tbody></table>
